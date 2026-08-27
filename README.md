@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # Learn by Stories (Agent Skill)
 
 A portable [Agent Skill](https://agentskills.io) that turns abstract knowledge
@@ -25,7 +27,8 @@ learn-by-stories/
 │   ├── interest-anchors.md    # learner-anchor method & examples
 │   ├── self-check.md          # final 10-point self-check
 │   └── worked-examples.md     # full worked patterns
-└── README.md                  # this file
+├── README.md                  # this file (English)
+└── README.zh-CN.md            # Chinese version
 ```
 
 ## Installation
